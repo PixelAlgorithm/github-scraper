@@ -1,0 +1,11 @@
+Inferences from Descriptive Statistics and Visualizations
+--------------------------------------------------------
+
+1. Most trending repositories use C#, Python, JavaScript, or TypeScript.
+2. C# and Python projects tend to have the highest star counts.
+3. AI, automation, and developer tools are common among top repositories.
+4. The bar chart shows C# as the most frequent language, followed by Python and JavaScript.
+5. The boxplot reveals wide variation in stars for each language, with some outliers.
+6. Many repositories have moderate popularity, but a few are extremely popular.
+
+Note: The graphs visually confirm the dominance of C#, Python, and JavaScript, and show that star counts vary widely within each language group.

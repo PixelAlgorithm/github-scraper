@@ -1,0 +1,21 @@
+RepoName,Description,Language,Stars
+pedroslopez/whatsapp-web.js,A WhatsApp client library for NodeJS that connects through the WhatsApp Web browser app,JavaScript,18461
+dockur/windows,Windows inside a Docker container.,Shell,43829
+JetBrains/koog,"Koog is the official Kotlin framework for building and running robust, scalable and production-ready AI agents across all platforms – from backend services to Android and iOS, JVM, and even in-browser environments. Koog is based on our AI products expertise and provides proven solutions for complex LLM and AI problems",Kotlin,2752
+microsoft/PowerToys,Windows system utilities to maximize productivity,C#,122866
+LukeGus/Termix,"Termix is a web-based server management platform with SSH terminal, tunneling, and file editing capabilities.",TypeScript,2321
+appcypher/awesome-mcp-servers,Awesome MCP Servers - A curated list of Model Context Protocol servers,Not specified,3748
+ashishpatel26/500-AI-Agents-Projects,"The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more.",Not specified,9027
+kgrzybek/modular-monolith-with-ddd,Full Modular Monolith application with Domain-Driven Design approach.,C#,12621
+fullstackhero/dotnet-starter-kit,"Production Grade Cloud-Ready .NET 9 Starter Kit (Web API + Blazor Client) with Multitenancy Support, and Clean/Modular Architecture that saves roughly 200+ Development Hours! All Batteries Included.",C#,5851
+jasontaylordev/CleanArchitecture,Clean Architecture Solution Template for ASP.NET Core,Bicep,18802
+dotnet/eShop,A reference .NET application implementing an eCommerce site,C#,8814
+chiphuyen/aie-book,"[WIP] Resources for AI engineers. Also contains supporting materials for the book AI Engineering (Chip Huyen, 2025)",Jupyter Notebook,7188
+dipakkr/A-to-Z-Resources-for-Students,✅ Curated list of resources for college students,Not specified,19152
+oraios/serena,A powerful coding agent toolkit providing semantic retrieval and editing capabilities (MCP server & Agno integration),Python,11055
+aquasecurity/trivy,"Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",Go,28133
+HKUDS/DeepCode,"""DeepCode: Open Agentic Coding (Paper2Code & Text2Web & Text2Backend)""",Python,5248
+activepieces/activepieces,AI Agents & MCPs & AI Workflow Automation • (280+ MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents,TypeScript,17305
+kestra-io/kestra,"⚡ Universal Workflow Orchestration Platform — Code in any language, run anywhere. 800+ plugins for data, infrastructure, and AI automation.",Java,20511
+TapXWorld/ChinaTextbook,所有小初高、大学PDF教材。,Roff,48077
+carthage-software/mago,Mago is a toolchain for PHP that aims to provide a set of tools to help developers write better code.,Rust,795
